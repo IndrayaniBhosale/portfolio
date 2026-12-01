@@ -229,7 +229,7 @@ export const Stills: Still[] = [
 // Spotify: paste a PUBLIC playlist link, e.g. "https://open.spotify.com/playlist/37i9dQZF1DXcBWIGoYBM5M".
 // When set, the music box shows a Spotify player. Visitors logged in to Spotify hear full songs,
 // everyone else hears 30-second previews. Leave "" to hide it.
-export const SpotifyPlaylistUrl: string = "https://open.spotify.com/playlist/0jp0IgsKjchAdpZJXYtuNy";
+export const SpotifyPlaylistUrl: string = "https://open.spotify.com/playlist/0jp0IgsKjchAdpZJXYtuNy?si=756SmlagRMmr9jJk6Yyg9A";
 
 // Optional: 5 to 7 song links (open the song in Spotify > Share > Copy link). When filled, the music box plays
 // these in order and loops back to the first, instead of playing the playlist. Leave empty to use the playlist.
