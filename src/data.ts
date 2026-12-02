@@ -120,7 +120,7 @@ export const Jobs: Job[] = [
   {
     role: "Data Science Intern, YBI Foundation",
     org: "Remote, IND",
-    dates: "Jun 2023 - Jul 2023",
+    dates: "May 2023 - Jul 2023",
     highlights: [
       "Cleaned, consolidated, and mined 50K+ transaction records to surface trends, then built classification and regression models achieving 90%+ accuracy using Scikit-learn.",
       "Built Power BI and Tableau dashboards, plus Matplotlib and Seaborn visuals, to support downstream analytics, cutting reporting and data-cleaning time by 40%",
